@@ -1,0 +1,65 @@
+/*Box model reset*/
+*, *::before, *::after{
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+/*Colors*/
+:root{
+    --italy-green: rgb(0,146,70); 
+    --italy-white: rgb(241, 242, 241); 
+    --italy-red: rgb(206,43,55); 
+    --bg-color: rgb(244, 246, 248); 
+    --text-primary: rgb(28,30,33); 
+    --text-secondary: rgb(96, 103, 112); 
+}
+
+/*Centering with flexbox*/
+body{
+    background-color: var(--bg-color); 
+    color: var(--text-primary); 
+    font-family: system-ui, -apple-system, sans-serif; 
+    min-height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+}
+.container{
+    width: 90%; 
+    max-width: 680px; 
+    text-align: center; 
+}
+.page-header{
+    margin-bottom: 1.5rem; 
+}
+.page-header h1{
+    font-size: 2rem; 
+    margin-bottom: 0.3rem; 
+}
+.page-header p, 
+.page-footer p{
+    font-size: 0.95rem; 
+    color: var(--text-secondary); 
+}
+/*Flag layout*/
+.flag-italy{
+    width: 100%; 
+    aspect-ratio: 3 / 2; 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    border: 1px solid rgba(0,0,0,0.15); 
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12); 
+}
+.green{
+    background-color: var(--italy-green); 
+}
+.white{
+    background-color: var(--italy-white); 
+}
+.red{
+    background-color: var(--italy-red); 
+}
+.page-footer{
+    margin-top: 1.25rem; 
+}
